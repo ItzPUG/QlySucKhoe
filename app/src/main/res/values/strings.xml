@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">QlySucKhoe</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string-array name="activity_levels">
+        <item>Ít vận động</item>
+        <item>Trung bình</item>
+        <item>Năng động</item>
+    </string-array>
+    <string-array name="snooze_options">
+        <item>Không báo lại</item>
+        <item>5 phút</item>
+        <item>10 phút</item>
+        <item>15 phút</item>
+    </string-array>
+
+    <string name="add">Add new item</string>
+</resources>

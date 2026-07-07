@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="1080dp"
+    android:height="400dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="400">
+
+    <!-- Gradient nền chính với bo góc trái dưới -->
+    <path
+        android:pathData="M0,0 L1080,0 L1080,400 Q540,350 0,400 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startY="0"
+                android:endY="400"
+                android:startColor="#8E2DE2"
+                android:endColor="#4A00E0"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+
+
+    <!-- Lớp sóng xa (rất mờ, alpha thấp) -->
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M0,250 Q270,310 540,250 T1080,250 L1080,400 L0,400 Z" />
+
+    <!-- Lớp sóng giữa (màu trắng mờ hơn) -->
+    <path
+        android:fillColor="#60FFFFFF"
+        android:pathData="M0,280 Q270,340 540,280 T1080,280 L1080,400 L0,400 Z" />
+
+    <!-- Lớp sóng gần (đậm hơn, highlight) -->
+    <path
+        android:fillColor="#80FFFFFF"
+        android:pathData="M0,310 Q270,370 540,310 T1080,310 L1080,400 L0,400 Z" />
+
+</vector>

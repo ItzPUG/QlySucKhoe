@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Tiêu đề -->
+        <TextView
+            android:text="Cập nhật ghi chú"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#000"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Title -->
+        <EditText
+            android:id="@+id/edtTitle"
+            android:hint="Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textCapSentences"
+            android:backgroundTint="#CCCCCC" />
+
+        <!-- Activity type -->
+        <EditText
+            android:id="@+id/edtActivityType"
+            android:hint="Activity (e.g., Walking, Running)"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#CCCCCC" />
+
+        <!-- Start time -->
+        <EditText
+            android:id="@+id/edtStartTime"
+            android:hint="Start (e.g., Today 6:13 AM)"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#CCCCCC" />
+
+        <!-- Duration -->
+        <EditText
+            android:id="@+id/edtDuration"
+            android:hint="Duration (e.g., 30 min)"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#CCCCCC" />
+
+        <!-- Intensity -->
+        <EditText
+            android:id="@+id/edtIntensity"
+            android:hint="Intensity (Heart Points)"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#CCCCCC" />
+
+        <!-- Distance -->
+        <EditText
+            android:id="@+id/edtDistance"
+            android:hint="Distance (km)"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#CCCCCC" />
+
+        <!-- Energy -->
+        <EditText
+            android:id="@+id/edtEnergy"
+            android:hint="Energy expended (Cal)"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:backgroundTint="#CCCCCC" />
+
+        <!-- Steps -->
+        <EditText
+            android:id="@+id/edtSteps"
+            android:hint="Steps"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:backgroundTint="#CCCCCC" />
+
+        <!-- Notes -->
+        <EditText
+            android:id="@+id/edtNotes"
+            android:hint="Add notes"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minLines="3"
+            android:gravity="top"
+            android:backgroundTint="#CCCCCC" />
+
+        <!-- Update button -->
+        <Button
+            android:id="@+id/btnUpdate"
+            android:text="Cập nhật"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/purple_500"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </LinearLayout>
+</ScrollView>

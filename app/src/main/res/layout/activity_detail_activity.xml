@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_card"
+        android:padding="24dp">
+
+        <!-- Tiêu đề -->
+        <TextView
+            android:id="@+id/tvDetailTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tên hoạt động"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:gravity="center"
+            android:paddingBottom="16dp" />
+
+        <!-- Loại hoạt động -->
+        <TextView
+            android:id="@+id/tvDetailType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🏃 Hoạt động: Chạy bộ"
+            android:textSize="18sp"
+            android:textColor="#333"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Thời gian bắt đầu -->
+        <TextView
+            android:id="@+id/tvDetailStartTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🕒 Bắt đầu: 06:30"
+            android:textSize="18sp"
+            android:textColor="#333"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Thời lượng -->
+        <TextView
+            android:id="@+id/tvDetailDuration"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⏱ Thời lượng: 45 phút"
+            android:textSize="18sp"
+            android:textColor="#333"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Cường độ -->
+        <TextView
+            android:id="@+id/tvDetailIntensity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💪 Cường độ: Trung bình"
+            android:textSize="18sp"
+            android:textColor="#333"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Quãng đường -->
+        <TextView
+            android:id="@+id/tvDetailDistance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📏 Quãng đường: 5 km"
+            android:textSize="18sp"
+            android:textColor="#333"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Năng lượng -->
+        <TextView
+            android:id="@+id/tvDetailEnergy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔥 Năng lượng tiêu hao: 320 kcal"
+            android:textSize="18sp"
+            android:textColor="#333"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Số bước chân -->
+        <TextView
+            android:id="@+id/tvDetailSteps"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="👣 Bước chân: 6200"
+            android:textSize="18sp"
+            android:textColor="#333"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Ghi chú -->
+        <TextView
+            android:id="@+id/tvDetailNote"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📝 Ghi chú: Cảm thấy thoải mái"
+            android:textSize="18sp"
+            android:textColor="#333"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Ngày -->
+        <TextView
+            android:id="@+id/tvDetailDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📅 Ngày: 01/11/2025"
+            android:textSize="18sp"
+            android:textColor="#333"
+            android:layout_marginBottom="8dp" />
+
+    </LinearLayout>
+</ScrollView>

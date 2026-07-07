@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "31645059019",
+    "firebase_url": "https://qlysuckhoe-default-rtdb.firebaseio.com",
+    "project_id": "qlysuckhoe",
+    "storage_bucket": "qlysuckhoe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:31645059019:android:ae22630f9f9bb3ac9f584e",
+        "android_client_info": {
+          "package_name": "com.example.qlysuckhoe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMmFPdA9YNy2Z6Xc_rXSqXG64x1nwnom0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

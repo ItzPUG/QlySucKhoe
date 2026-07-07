@@ -1,0 +1,38 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="Home" />
+
+        <item android:id="@+id/nav_bmi"
+            android:icon="@drawable/ic_food"
+            android:title="BMI" />
+
+        <item android:id="@+id/nav_chat"
+            android:icon="@drawable/ic_water"
+            android:title="GroupChat" />
+    </group>
+    <item
+        android:id="@+id/nav_statistics"
+        android:title="Thống kê sức khỏe"
+        android:icon="@drawable/ic_chart" />
+    <item
+        android:id="@+id/nav_reminder"
+        android:title="Nhắc nhở thông minh"
+        android:icon="@drawable/ic_alarm" />
+    <item
+        android:id="@+id/nav_reminder_list"
+        android:title="Danh sách nhắc nhở"
+        android:icon="@drawable/ic_alarm" />
+
+    <item android:title="Profile">
+        <menu>
+            <item android:id="@+id/nav_profile"
+                android:icon="@drawable/ic_person"
+                android:title="Profile" />
+            <item android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="Log out" />
+        </menu>
+    </item>
+</menu>

@@ -1,0 +1,11 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Gradient màu tím xanh giống shape thứ 2 -->
+    <gradient
+        android:startColor="#6A5ACD"
+        android:endColor="#836FFF"
+        android:angle="60" />
+    <!-- Bóng nhẹ -->
+    <padding android:bottom="8dp" />
+</shape>
